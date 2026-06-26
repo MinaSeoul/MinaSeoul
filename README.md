@@ -15,7 +15,7 @@ Double majoring in Big Data
 
 ## Research Experience
 
-### SM-HCAI Lab — Undergraduate Researcher
+### HCAI Lab — Undergraduate Researcher
 
 - Studying HCI theory and AI agent design
 - Conducting systematic literature reviews
