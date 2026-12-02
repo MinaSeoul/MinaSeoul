@@ -4,7 +4,8 @@
 
 🎓 **Undergraduate student in AI Engineering | Double majoring in Big Data**
 
-I’m interested in how people make decisions and how software can help them understand their options. When I build with AI, I want people to be able to see the reasoning behind a recommendation and decide how much to trust it.
+I’m interested in how people make decisions and how software can help them understand their options.<br>
+When I build with AI, I want people to be able to see the reasoning behind a recommendation and decide how much to trust it.
 
 ## At a Glance
 ![HCAI](https://img.shields.io/badge/Human--Centered_AI-HCAI-C8B6FF?style=for-the-badge)
