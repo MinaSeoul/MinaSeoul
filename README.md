@@ -1,5 +1,3 @@
-![header](https://capsule-render.vercel.app/api?type=waving&height=250&color=0:C8B6FF,50:B8C0FF,100:BBD0FF&text=Welcome%20to%20Mina%27s%20GitHub&fontSize=50&textBg=false&fontColor=4B1D78)
-
 ![header](https://capsule-render.vercel.app/api?type=waving&height=250&color=0:C8B6FF,50:B8C0FF,100:BBD0FF&text=Welcome%20to%20Mina%27s%20GitHub&fontSize=50&fontAlignY=43&textBg=false&fontColor=4B1D78)
 
 # About Me
